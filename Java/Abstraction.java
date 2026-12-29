@@ -1,4 +1,11 @@
-/*Java requires every public top-level class or interface to be saved in its own .java file with the exact same name. */
+/*Java requires every public top-level class or interface to be saved in its own .java file with the exact same name.
+Abstract class vs interface?
+Abstract class	| Interface
+Can have instance variables	| 	Fields are implicitly public static final
+Can have constructors	| 	Cannot have constructors
+Can have abstract and concrete methods	| 	Can have abstract, default and static methods
+Class can extend one class	| 	Class can implement multiple interfaces
+ */
 interface Payment {
     void pay(double amount);
 }
