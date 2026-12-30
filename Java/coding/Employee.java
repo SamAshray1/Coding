@@ -16,4 +16,12 @@ public class Employee {
     public double getSalary() {
         return salary;
     }
+
+    public String getDepartment() {
+        return department;
+    }
+
+    public String getName() {
+        return name;
+    }
 }
